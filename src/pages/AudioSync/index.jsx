@@ -71,6 +71,10 @@ const translations = {
       {
         title: "Windows Defender bloqueando a instalação?",
         desc: <>O Windows Defender pode exibir um alerta de segurança (SmartScreen) ao abrir ou instalar o programa porque ele não possui uma assinatura digital paga. O programa é 100% seguro (antivírus de terceiros como o Kaspersky não o bloqueiam) e de código aberto, permitindo que qualquer pessoa <a href="https://github.com/RafaelParoni/AUDIO-SYNC" target="_blank" rel="noopener noreferrer" style={{ color: '#06B6D4', textDecoration: 'underline' }}>verifique o código fonte</a>. Basta clicar em 'Mais informações' e depois em 'Executar assim mesmo'.</>
+      },
+      {
+        title: "O cliente não esta conectando?",
+        desc: <>Verifique que o computador (Cliente) tem uma saida de áudio. (caso não tenha uma saida de áudio fiísica você pode criar uma virtual com <a href="https://vb-audio.com/Cable/" target="_blank" rel="noopener noreferrer" style={{ color: '#06B6D4', textDecoration: 'underline' }}>VB-CABLE</a> do VB-AUDIO. após adicionar uma saida de audio pare o processo e inice novamente.</>
       }
     ]
   },
@@ -138,6 +142,10 @@ const translations = {
       {
         title: "Windows Defender blocking the installation?",
         desc: <>Windows Defender might show a security alert (SmartScreen) when opening or installing the program because it does not have a paid digital signature. The software is 100% safe (third-party antiviruses like Kaspersky don't block it) and open-source, allowing anyone to <a href="https://github.com/RafaelParoni/AUDIO-SYNC" target="_blank" rel="noopener noreferrer" style={{ color: '#06B6D4', textDecoration: 'underline' }}>verify the source code</a>. Just click on 'More info' and then 'Run anyway'.</>
+      },
+      {
+        title: "Client not connecting?",
+        desc: <>Make sure the computer (Client) has an audio output. (If you don't have a physical audio output, you can create a virtual one with <a href="https://vb-audio.com/Cable/" target="_blank" rel="noopener noreferrer" style={{ color: '#06B6D4', textDecoration: 'underline' }}>VB-CABLE</a> by VB-AUDIO.) After adding an audio output, stop the process and start it again.</>
       }
     ]
   },
@@ -205,6 +213,10 @@ const translations = {
       {
         title: "¿Windows Defender bloqueando la instalación?",
         desc: <>Windows Defender podría mostrar una alerta de seguridad (SmartScreen) al abrir o instalar el programa debido a que no tiene una firma digital de pago. El software es 100% seguro (antivirus de terceros como Kaspersky no lo bloquean) y de código abierto, permitiendo que cualquiera pueda <a href="https://github.com/RafaelParoni/AUDIO-SYNC" target="_blank" rel="noopener noreferrer" style={{ color: '#06B6D4', textDecoration: 'underline' }}>verificar el código fuente</a>. Simplemente haz clic en 'Más información' y luego en 'Ejecutar de todas formas'.</>
+      },
+      {
+        title: "¿El cliente no se conecta?",
+        desc: <>Verifica que la computadora (Cliente) tenga una salida de audio. (Si no tienes una salida de audio física, puedes crear una virtual con <a href="https://vb-audio.com/Cable/" target="_blank" rel="noopener noreferrer" style={{ color: '#06B6D4', textDecoration: 'underline' }}>VB-CABLE</a> de VB-AUDIO). Después de agregar una salida de audio, detén el proceso e inícialo nuevamente.</>
       }
     ]
   }
