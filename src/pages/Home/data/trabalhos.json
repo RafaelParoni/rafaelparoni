@@ -128,21 +128,21 @@
   },
   {
     "id": 8,
-    "nome": "Audio Sync",
+    "nome": "Flow",
     "descricao": {
-      "pt": "Espelhe o áudio do seu computador em tempo real para outra máquina na rede local.",
-      "en": "Mirror your computer's audio in real-time to another machine on the local network.",
-      "es": "Duplique el audio de su computadora en tiempo real a otra máquina en la red local."
+      "pt": "Use o mesmo mouse, teclado, som e copiar/colar em vários computadores pela mesma rede.",
+      "en": "Use the same mouse, keyboard, audio, and copy/paste across multiple computers on the same network.",
+      "es": "Usa el mismo ratón, teclado, sonido y copiar/pegar en varias computadoras dentro de la misma red."
     },
     "prioridade": 93,
     "destaque": false,
     "icon": "Code",
-    "link": "/audio-sync",
-    "github": "https://github.com/RafaelParoni/AUDIO-SYNC",
+    "link": "/flow",
+    "github": "https://github.com/RafaelParoni/Flow",
     "tags": [
       "Python",
-      "pyaudiowpatch",
-      "CustomTkinter"
+      "pywebview",
+      "PyAudioWPatch"
     ]
   }
 ]

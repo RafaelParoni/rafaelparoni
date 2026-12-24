@@ -8,7 +8,7 @@ import QrCustom from './pages/QrCustom'
 import ParoniDeck from './pages/ParoniDeck'
 import FocalFrame from './pages/FocalFrame'
 
-import AudioSync from './pages/AudioSync'
+import Flow from './pages/Flow'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -19,7 +19,8 @@ createRoot(document.getElementById('root')).render(
         <Route path="/qr-custom" element={<QrCustom />} />
         <Route path="/paroni-deck" element={<ParoniDeck />} />
         <Route path="/focal-frame" element={<FocalFrame />} />
-        <Route path="/audio-sync" element={<AudioSync />} />
+        <Route path="/flow" element={<Flow />} />
+        <Route path="/audio-sync" element={<Flow />} />
       </Routes>
     </BrowserRouter>
   </StrictMode>
