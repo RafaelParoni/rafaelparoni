@@ -7,8 +7,8 @@
       "en": "A premium, responsive, and modern game inspired by the classics Wordle and Termo, featuring a paleontological and scientific theme.",
       "es": "Un juego premium, responsivo y moderno inspirado en los clásicos Wordle y Termo, con temática paleontológica y científica."
     },
-    "prioridade": 98,
-    "destaque": true,
+    "prioridade": 2,
+    "destaque": false,
     "icon": "Code",
     "link": "https://letrassauro.vercel.app/",
     "github": "https://github.com/RafaelParoni/LetrassauroAPI",
@@ -43,7 +43,7 @@
       "en": "A Windows PC software, built with Python, designed to download videos and audio from YouTube, TikTok, and Instagram, as well as songs from Spotify.",
       "es": "Un software para PC con Windows, desarrollado con Python, diseñado para descargar vídeos y audios de YouTube, TikTok e Instagram, así como canciones de Spotify."
     },
-    "prioridade": 99,
+    "prioridade": 98,
     "destaque": true,
     "icon": "Code",
     "link": "/downloader",
@@ -61,7 +61,7 @@
       "en": "A modern web-based Stream Deck to control Soundpad and adjust individual app volumes (Spotify, Chrome) directly from your phone.",
       "es": "Un Stream Deck web moderno para controlar Soundpad y ajustar el volumen de aplicaciones individuales (Spotify, Chrome) directamente desde el móvil."
     },
-    "prioridade": 96,
+    "prioridade": 26,
     "destaque": false,
     "icon": "Back-end/Front-end",
     "link": "/paroni-deck",
@@ -79,7 +79,7 @@
       "en": "FastClip Paroni is a modern, lightning-fast web app for clipping long-form videos.",
       "es": "FastClip Paroni es una aplicación web moderna y extremadamente rápida para cortar vídeos largos."
     },
-    "prioridade": 97,
+    "prioridade": 27,
     "destaque": true,
     "icon": "Front-end",
     "link": "https://fast-clip.vercel.app/",
@@ -98,7 +98,7 @@
       "en": "A FREE QR Code Creator in a customized way.",
       "es": "Un creador de QR Code GRATIS de forma personalizada."
     },
-    "prioridade": 95,
+    "prioridade": 25,
     "destaque": false,
     "icon": "Front-end",
     "link": "/qr-custom",
@@ -116,7 +116,7 @@
       "en": "Web application for capturing video frames.",
       "es": "Aplicación web para capturar fotogramas de vídeos."
     },
-    "prioridade": 94,
+    "prioridade": 24,
     "destaque": false,
     "icon": "Front-end",
     "link": "/focal-frame",
@@ -134,8 +134,8 @@
       "en": "Use the same mouse, keyboard, audio, and copy/paste across multiple computers on the same network.",
       "es": "Usa el mismo ratón, teclado, sonido y copiar/pegar en varias computadoras dentro de la misma red."
     },
-    "prioridade": 93,
-    "destaque": false,
+    "prioridade": 99,
+    "destaque": true,
     "icon": "Code",
     "link": "/flow",
     "github": "https://github.com/RafaelParoni/Flow",
