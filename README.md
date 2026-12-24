@@ -42,13 +42,12 @@
 | Projeto | Descrição | Tecnologias | Site | Repositório |
 | :--- | :--- | :--- | :--- | :--- |
 | 📌 **Paroni Downloader** | Software para Windows para download de mídias (YouTube, TikTok, Instagram e Spotify). | `Python`, `HTML` | [Site oficial](https://rafaelparoni.vercel.app/downloader) | [Repositório](https://github.com/RafaelParoni/Paroni-Downloader) |
-| 📌 **Letrassauro** | Jogo responsivo inspirado em Wordle/Termo com temática paleontológica e científica. | `Node.js`, `TypeScript` | [Site oficial](https://letrassauro.vercel.app/) | [Repositório](https://github.com/RafaelParoni/LetrassauroAPI) |
+| 📌 **Flow** | KVM Multi-PC na rede local para compartilhar mouse, teclado, atalhos, áudio e clipboard entre computadores. | `Python`, `pywebview` | [Site oficial](https://rafaelparoni.vercel.app/flow) | [Repositório](https://github.com/RafaelParoni/Flow) |
 | 📌 **FastClip** | Aplicação web moderna e rápida para clipping de vídeos longos. | `React.js`, `FFmpeg.wasm`, `JSZip` | [Site oficial](https://fast-clip.vercel.app/) | [Repositório](https://github.com/RafaelParoni/FastClipParoni) |
 | **ParoniDeck** | Stream Deck web moderno para controlar Soundpad e volumes de apps pelo celular. | `React.js`, `Node.js` | [Site oficial](https://rafaelparoni.vercel.app/paroni-deck) | [Repositório](https://github.com/RafaelParoni/ParoniDeck) |
 | **QR Custom** | Criador de QR Code gratuito e altamente customizado. | `React.js`, `qrcode.react` | [Site oficial](https://rafaelparoni.vercel.app/qr-custom) | [Repositório](https://github.com/RafaelParoni/rafaelparoni/tree/main/src/pages/QrCustom) |
 | **Focal Frame** | Aplicação web para captura de frames de vídeos. | `React.js`, `Vanilla JS` | [Site oficial](https://rafaelparoni.vercel.app/focal-frame) | [Repositório](https://github.com/RafaelParoni/rafaelparoni/tree/main/src/pages/FocalFrame) |
-| **Flow** | KVM Multi-PC na rede local para compartilhar mouse, teclado, atalhos, áudio e clipboard entre computadores. | `Python`, `pywebview` | [Site oficial](https://rafaelparoni.vercel.app/flow) | [Repositório](https://github.com/RafaelParoni/Flow) |
-
+|  **Letrassauro** | Jogo responsivo inspirado em Wordle/Termo com temática paleontológica e científica. | `Node.js`, `TypeScript` | [Site oficial](https://letrassauro.vercel.app/) | [Repositório](https://github.com/RafaelParoni/LetrassauroAPI) |
 ---
 
 ### 🌐 Conecte-se Comigo
