@@ -137,7 +137,7 @@
     "prioridade": 99,
     "destaque": true,
     "icon": "Code",
-    "link": "/flow",
+    "link": "https://flow.rafaelparoni.dev/",
     "github": "https://github.com/RafaelParoni/Flow",
     "tags": [
       "Python",
