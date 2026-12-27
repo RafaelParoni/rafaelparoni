@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { profile } from '../../data/profile';
 import {
   ArrowUpRightIcon,
@@ -14,6 +14,7 @@ import {
 import './Contact.css';
 
 const PROJECT_TYPES = ['Site', 'Bot', 'Software', 'Vaga'];
+const MAX_TEXTAREA_HEIGHT = 360;
 
 export function Contact() {
   const [name, setName] = useState('');
@@ -21,6 +22,17 @@ export function Contact() {
   const [message, setMessage] = useState('');
   const [submitted, setSubmitted] = useState(false);
   const [discordCopied, setDiscordCopied] = useState(false);
+  const messageRef = useRef(null);
+
+  useEffect(() => {
+    const el = messageRef.current;
+    if (!el) return;
+    el.style.height = 'auto';
+    const nextHeight = Math.min(el.scrollHeight, MAX_TEXTAREA_HEIGHT);
+    el.style.height = `${nextHeight}px`;
+    el.style.overflowY =
+      el.scrollHeight > MAX_TEXTAREA_HEIGHT ? 'auto' : 'hidden';
+  }, [message]);
 
   const handleCopyDiscord = async () => {
     try {
@@ -236,6 +248,7 @@ export function Contact() {
                 Mensagem
               </label>
               <textarea
+                ref={messageRef}
                 id="contact-message"
                 className="contact__textarea"
                 rows={4}

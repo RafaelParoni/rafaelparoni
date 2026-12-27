@@ -314,8 +314,10 @@
 }
 
 .contact__textarea {
-  resize: vertical;
+  resize: none;
   min-height: 104px;
+  max-height: 360px;
+  overflow-y: hidden;
 }
 
 .contact__type-group {
