@@ -156,6 +156,30 @@ export function Contact() {
                 <ArrowUpRightIcon size={14} />
               </a>
             </div>
+
+            {/* QR Code do WhatsApp (visível no desktop/PC) */}
+            <div className="contact__qr-card">
+              <div className="contact__qr-info">
+                <span className="contact__qr-eyebrow">
+                  <WhatsAppIcon size={13} />
+                  <span>ESCANEIE PELO CELULAR</span>
+                </span>
+                <p className="contact__qr-title">Abrir conversa no WhatsApp</p>
+                <p className="contact__qr-text">
+                  Está no computador? Aponte a câmera do celular para o QR Code
+                  abaixo e fale comigo direto no WhatsApp.
+                </p>
+              </div>
+
+              <div className="contact__qr-frame">
+                <img
+                  src="/images/WHATSAPP-QR-CUSTOM.svg"
+                  alt="QR Code para iniciar conversa no WhatsApp com Rafael Paroni"
+                  className="contact__qr-img"
+                  loading="lazy"
+                />
+              </div>
+            </div>
           </div>
 
           {/* Coluna direita: formulário simples */}
