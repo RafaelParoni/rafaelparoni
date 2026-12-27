@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { profile } from '../../data/profile';
 import {
   ArrowUpRightIcon,
@@ -14,6 +14,7 @@ import {
 import './Contact.css';
 
 const PROJECT_TYPES = ['Site', 'Bot', 'Software', 'Vaga'];
+const MAX_TEXTAREA_HEIGHT = 360;
 
 export function Contact() {
   const [name, setName] = useState('');
@@ -21,6 +22,17 @@ export function Contact() {
   const [message, setMessage] = useState('');
   const [submitted, setSubmitted] = useState(false);
   const [discordCopied, setDiscordCopied] = useState(false);
+  const messageRef = useRef(null);
+
+  useEffect(() => {
+    const el = messageRef.current;
+    if (!el) return;
+    el.style.height = 'auto';
+    const nextHeight = Math.min(el.scrollHeight, MAX_TEXTAREA_HEIGHT);
+    el.style.height = `${nextHeight}px`;
+    el.style.overflowY =
+      el.scrollHeight > MAX_TEXTAREA_HEIGHT ? 'auto' : 'hidden';
+  }, [message]);
 
   const handleCopyDiscord = async () => {
     try {
@@ -156,6 +168,30 @@ export function Contact() {
                 <ArrowUpRightIcon size={14} />
               </a>
             </div>
+
+            {/* QR Code do WhatsApp (visível no desktop/PC) */}
+            <div className="contact__qr-card">
+              <div className="contact__qr-info">
+                <span className="contact__qr-eyebrow">
+                  <WhatsAppIcon size={13} />
+                  <span>ESCANEIE PELO CELULAR</span>
+                </span>
+                <p className="contact__qr-title">Abrir conversa no WhatsApp</p>
+                <p className="contact__qr-text">
+                  Está no computador? Aponte a câmera do celular para o QR Code
+                  abaixo e fale comigo direto no WhatsApp.
+                </p>
+              </div>
+
+              <div className="contact__qr-frame">
+                <img
+                  src="/images/WHATSAPP-QR-CUSTOM.svg"
+                  alt="QR Code para iniciar conversa no WhatsApp com Rafael Paroni"
+                  className="contact__qr-img"
+                  loading="lazy"
+                />
+              </div>
+            </div>
           </div>
 
           {/* Coluna direita: formulário simples */}
@@ -212,6 +248,7 @@ export function Contact() {
                 Mensagem
               </label>
               <textarea
+                ref={messageRef}
                 id="contact-message"
                 className="contact__textarea"
                 rows={4}
