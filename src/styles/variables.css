@@ -1,0 +1,81 @@
+:root {
+  /* Tipografia */
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Layout */
+  --container-max: 1120px;
+  --navbar-height: 68px;
+  --grid-size: 40px;
+
+  /* Raios sóbrios */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+
+  /* Transições */
+  --transition-fast: 160ms ease;
+  --transition-base: 240ms ease;
+
+  /* Tema Claro (padrão) */
+  --bg-page: #f6f5f1;
+  --bg-surface: #ffffff;
+  --bg-surface-muted: #eceae3;
+  --bg-navbar: rgba(246, 245, 241, 0.88);
+
+  --grid-line: rgba(22, 22, 20, 0.065);
+
+  --text-primary: #161614;
+  --text-secondary: #595853;
+  --text-muted: #7c7a73;
+
+  --border-subtle: #dedcd4;
+  --border-strong: #c4c1b8;
+
+  /* Cor principal: azul editorial sóbrio */
+  --accent: #1d4ed8;
+  --accent-hover: #1e40af;
+
+  /* Botão primário sólido */
+  --btn-primary-bg: #1d4ed8;
+  --btn-primary-text: #ffffff;
+  --btn-primary-hover: #1e40af;
+
+  /* Contorno tipográfico atrás da foto recortada */
+  --stage-watermark: rgba(22, 22, 20, 0.08);
+  --stage-crosshair: rgba(22, 22, 20, 0.28);
+
+  /* Skeleton loading */
+  --skeleton-base: #e7e5dd;
+  --skeleton-shine: #f4f3ee;
+}
+
+[data-theme='dark'] {
+  --bg-page: #111110;
+  --bg-surface: #181816;
+  --bg-surface-muted: #1c1c19;
+  --bg-navbar: rgba(17, 17, 16, 0.88);
+
+  --grid-line: rgba(243, 242, 238, 0.055);
+
+  --text-primary: #f3f2ee;
+  --text-secondary: #a19f97;
+  --text-muted: #76746d;
+
+  --border-subtle: #282724;
+  --border-strong: #3d3c37;
+
+  /* Cor principal no tema escuro */
+  --accent: #4b83f2;
+  --accent-hover: #6b9bf7;
+
+  --btn-primary-bg: #2563eb;
+  --btn-primary-text: #ffffff;
+  --btn-primary-hover: #3b82f6;
+
+  --stage-watermark: rgba(243, 242, 238, 0.07);
+  --stage-crosshair: rgba(243, 242, 238, 0.25);
+
+  --skeleton-base: #232320;
+  --skeleton-shine: #2e2e2a;
+}
