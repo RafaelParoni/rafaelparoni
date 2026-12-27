@@ -4,7 +4,7 @@ export const profile = {
   rolePrefix: 'Desenvolvedor',
   roleSpecialties: ['Back-end', 'Front-end', 'Discord Bots'],
   tagline: 'Focado em performance, código limpo e boas interfaces.',
-  location: 'SJC, SP',
+  location: 'SJC - SP',
   locationFull: 'São José dos Campos, SP',
   education: 'Ciência da Computação — UNIP (2024–2028)',
   availability: 'Estágio · Júnior · Freelance',

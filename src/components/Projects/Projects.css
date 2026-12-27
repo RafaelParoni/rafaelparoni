@@ -109,6 +109,20 @@
   margin-bottom: 32px;
 }
 
+.projects__empty {
+  grid-column: 1 / -1;
+  padding: 36px 24px;
+  text-align: center;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+}
+
+.projects__empty-text {
+  font-size: 0.94rem;
+  color: var(--text-secondary);
+}
+
 .project-card {
   display: flex;
   flex-direction: column;
@@ -125,6 +139,27 @@
 .project-card:hover {
   border-color: var(--border-strong);
   transform: translateY(-2px);
+}
+
+.project-card--starred {
+  border-color: rgba(234, 179, 8, 0.45);
+}
+
+.project-card--starred:hover {
+  border-color: rgba(234, 179, 8, 0.75);
+}
+
+.project-card__meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.project-card__star {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #eab308;
 }
 
 .project-card--skeleton {
