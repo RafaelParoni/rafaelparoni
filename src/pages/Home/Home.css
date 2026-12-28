@@ -8,7 +8,7 @@
 .hero__grid {
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-  align-items: end;
+  align-items: center;
   gap: 64px;
 }
 
@@ -211,34 +211,36 @@
   color: var(--text-secondary);
 }
 
-/* Composição com foto recortada (fundo transparente) */
+/* Card editorial do retrato */
 .hero__visual {
   width: 100%;
-  max-width: 410px;
+  max-width: 400px;
   justify-self: end;
 }
 
 .hero__stage {
   position: relative;
-  display: flex;
-  justify-content: center;
-  align-items: flex-end;
-  padding-top: 76px;
-  min-height: 440px;
-}
-
-/* Moldura atrás da foto: menor que a imagem para a cabeça/ombros vazarem no topo */
-.hero__frame {
-  position: absolute;
-  inset: 76px 0 0 0;
+  width: 100%;
+  aspect-ratio: 4 / 5;
   background-color: var(--bg-surface-muted);
   border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-xs);
+  border-radius: var(--radius-sm);
   overflow: hidden;
-  z-index: 1;
   transition:
-    background-color var(--transition-base),
-    border-color var(--transition-base);
+    border-color var(--transition-fast),
+    background-color var(--transition-base);
+}
+
+.hero__stage:hover {
+  border-color: var(--border-strong);
+}
+
+/* Sobreposição editorial (barra lateral azul + cantos técnicos) */
+.hero__frame {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
 }
 
 .hero__accent-bar {
@@ -255,7 +257,8 @@
   font-family: var(--font-mono);
   font-size: 0.75rem;
   line-height: 1;
-  color: var(--stage-crosshair);
+  color: rgba(255, 255, 255, 0.72);
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
   user-select: none;
 }
 
@@ -280,32 +283,22 @@
 }
 
 .hero__watermark {
-  position: absolute;
-  top: 24px;
-  left: 50%;
-  transform: translateX(-50%);
-  font-size: clamp(4.2rem, 8vw, 5.6rem);
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  line-height: 1;
-  color: var(--stage-watermark);
-  white-space: nowrap;
-  user-select: none;
-  transition: transform 360ms ease;
+  display: none;
 }
 
 .hero__portrait {
   position: relative;
   z-index: 2;
-  width: 92%;
-  max-width: 375px;
-  height: auto;
-  object-fit: contain;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
   user-select: none;
   pointer-events: none;
   opacity: 0;
   transition:
-    transform 360ms ease,
+    transform 420ms cubic-bezier(0.22, 1, 0.36, 1),
     opacity 280ms ease;
 }
 
@@ -315,13 +308,11 @@
 
 .hero__portrait-skeleton {
   position: absolute;
-  bottom: 0;
-  left: 50%;
-  transform: translateX(-50%);
+  inset: 0;
   z-index: 2;
-  width: 72%;
-  height: 330px;
-  border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
 }
 
 .hero__portrait-placeholder {
@@ -332,7 +323,8 @@
   align-items: center;
   justify-content: center;
   gap: 8px;
-  height: 360px;
+  width: 100%;
+  height: 100%;
   padding: 24px;
   text-align: center;
   font-size: 0.85rem;
@@ -350,11 +342,7 @@
 }
 
 .hero__stage:hover .hero__portrait {
-  transform: translateY(-4px);
-}
-
-.hero__stage:hover .hero__watermark {
-  transform: translateX(-50%) translateY(6px);
+  transform: scale(1.03);
 }
 
 .hero__caption {
@@ -400,14 +388,5 @@
 
   .btn {
     flex: 1 1 auto;
-  }
-
-  .hero__stage {
-    padding-top: 56px;
-    min-height: 360px;
-  }
-
-  .hero__frame {
-    inset: 56px 0 0 0;
   }
 }

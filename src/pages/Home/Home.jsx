@@ -118,7 +118,7 @@ export function Home() {
                     />
                   )}
                   <img
-                    src="/images/rafael-paroni.png"
+                    src="/images/rafael-paroni.jpeg"
                     alt="Retrato de Rafael Paroni"
                     className={`hero__portrait ${
                       imgLoaded ? 'hero__portrait--loaded' : ''
@@ -131,7 +131,7 @@ export function Home() {
               ) : (
                 <div className="hero__portrait-placeholder">
                   <span>Coloque sua foto PNG sem fundo em</span>
-                  <code>public/images/rafael-paroni.png</code>
+                  <code>public/images/rafael-paroni.jpeg</code>
                 </div>
               )}
             </div>
