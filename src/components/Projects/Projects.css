@@ -281,11 +281,31 @@
   padding: 3px 8px;
 }
 
-/* Botões do card */
-.project-card__actions {
+/* Rodapé e botões do card */
+.project-card__footer {
   margin-top: auto;
   padding-top: 18px;
   border-top: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.project-card__repos {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.project-card__links-label {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.project-card__actions {
   display: flex;
   flex-wrap: wrap;
   align-items: center;

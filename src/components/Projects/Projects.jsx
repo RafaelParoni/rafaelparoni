@@ -105,29 +105,72 @@ export function Projects() {
                   </ul>
                 )}
 
-                <div className="project-card__actions">
-                  {project.liveUrl && (
-                    <a
-                      href={project.liveUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="project-card__btn project-card__btn--primary"
-                    >
-                      <span>Ver ao vivo</span>
-                      <ArrowUpRightIcon size={15} />
-                    </a>
-                  )}
+                <div className="project-card__footer">
+                  {project.linksLabel ? (
+                    <>
+                      {project.liveUrl && (
+                        <div className="project-card__actions">
+                          <a
+                            href={project.liveUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="project-card__btn project-card__btn--primary"
+                          >
+                            <span>Site oficial</span>
+                            <ArrowUpRightIcon size={15} />
+                          </a>
+                        </div>
+                      )}
 
-                  {project.repoUrl && (
-                    <a
-                      href={project.repoUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="project-card__btn project-card__btn--outline"
-                    >
-                      <GitHubIcon size={15} />
-                      <span>GitHub</span>
-                    </a>
+                      {project.repoLinks.length > 0 && (
+                        <div className="project-card__repos">
+                          <span className="project-card__links-label">
+                            {project.linksLabel}
+                          </span>
+                          <div className="project-card__actions">
+                            {project.repoLinks.map((repo) => (
+                              <a
+                                key={repo.url}
+                                href={repo.url}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="project-card__btn project-card__btn--outline"
+                              >
+                                <GitHubIcon size={15} />
+                                <span>{repo.label}</span>
+                              </a>
+                            ))}
+                          </div>
+                        </div>
+                      )}
+                    </>
+                  ) : (
+                    <div className="project-card__actions">
+                      {project.liveUrl && (
+                        <a
+                          href={project.liveUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="project-card__btn project-card__btn--primary"
+                        >
+                          <span>Site oficial</span>
+                          <ArrowUpRightIcon size={15} />
+                        </a>
+                      )}
+
+                      {project.repoLinks.map((repo) => (
+                        <a
+                          key={repo.url}
+                          href={repo.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="project-card__btn project-card__btn--outline"
+                        >
+                          <GitHubIcon size={15} />
+                          <span>{repo.label}</span>
+                        </a>
+                      ))}
+                    </div>
                   )}
                 </div>
               </article>

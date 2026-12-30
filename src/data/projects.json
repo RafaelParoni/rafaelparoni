@@ -2,18 +2,33 @@
   {
     "id": "flow",
     "name": "Flow",
+    "linksLabel": "Versões e Repositórios",
     "starred": true,
     "category": "desktop",
-    "categoryLabel": "Software Desktop",
-    "summary": "KVM Multi-PC na rede local para controlar vários computadores com um único mouse e teclado, compartilhando atalhos, áudio e área de transferência.",
+    "categoryLabel": "Multiplataforma",
+    "summary": "KVM na rede local para controlar computadores e dispositivos (Windows, Linux e Android) com um único mouse e teclado, compartilhando atalhos, áudio e área de transferência.",
     "tags": [
       "Python",
-      "pywebview",
-      "Windows API",
+      "Windows",
+      "Linux",
+      "Android",
       "Rede Local"
     ],
     "liveUrl": "https://flow.rafaelparoni.dev/",
-    "repoUrl": "https://github.com/RafaelParoni/Flow"
+    "repoUrls": [
+      {
+        "label": "Windows",
+        "url": "https://github.com/RafaelParoni/Flow"
+      },
+      {
+        "label": "Linux",
+        "url": "https://github.com/RafaelParoni/Flow-Linux"
+      },
+      {
+        "label": "Android (APK)",
+        "url": "https://github.com/RafaelParoni/Flow-android"
+      }
+    ]
   },
   {
     "id": "paroni-downloader",
@@ -29,7 +44,9 @@
       "Windows"
     ],
     "liveUrl": "https://paroni-downloader.vercel.app/",
-    "repoUrl": "https://github.com/RafaelParoni/Paroni-Downloader"
+    "repoUrls": [
+      "https://github.com/RafaelParoni/Paroni-Downloader"
+    ]
   },
   {
     "id": "fastclip",
@@ -45,7 +62,9 @@
       "JSZip"
     ],
     "liveUrl": "https://fast-clip-paroni.vercel.app",
-    "repoUrl": "https://github.com/RafaelParoni/FastClipParoni"
+    "repoUrls": [
+      "https://github.com/RafaelParoni/FastClipParoni"
+    ]
   },
   {
     "id": "paronideck",
@@ -61,7 +80,9 @@
       "CSS"
     ],
     "liveUrl": null,
-    "repoUrl": "https://github.com/RafaelParoni/ParoniDeck"
+    "repoUrls": [
+      "https://github.com/RafaelParoni/ParoniDeck"
+    ]
   },
   {
     "id": "letrassauro",
@@ -77,7 +98,9 @@
       "REST API"
     ],
     "liveUrl": "https://letrassauro.vercel.app/",
-    "repoUrl": "https://github.com/RafaelParoni/LetrassauroAPI"
+    "repoUrls": [
+      "https://github.com/RafaelParoni/LetrassauroAPI"
+    ]
   },
   {
     "id": "qrcustom",
@@ -93,6 +116,8 @@
       "CSS"
     ],
     "liveUrl": "https://qr-custom.rafaelparoni.dev/",
-    "repoUrl": "https://github.com/RafaelParoni/QrCustom"
+    "repoUrls": [
+      "https://github.com/RafaelParoni/QrCustom"
+    ]
   }
 ]
