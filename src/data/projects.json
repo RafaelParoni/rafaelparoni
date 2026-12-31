@@ -31,6 +31,26 @@
     ]
   },
   {
+    "id": "marsvolans-bot",
+    "name": "MarsVolanss Discord Bot",
+    "starred": true,
+    "category": "discord-bot",
+    "categoryLabel": "Discord Bot",
+    "summary": "Bot de Discord em Node.js para a Streamer MarsVolanss focado em alertas automáticos de live na Twitch, comandos configuráveis pelo próprio Discord e reações automáticas no canal de boas-vindas.",
+    "tags": [
+      "JavaScript",
+      "(Node.js) Discord.js",
+      "API"
+    ],
+    "liveUrl": {
+      "label": "MarsVolanss Twitch",
+      "url": "https://www.twitch.tv/marsvolanss"
+    },
+    "repoUrls": [
+      "https://github.com/RafaelParoni/MarsVolanssDiscordBot"
+    ]
+  },
+  {
     "id": "paroni-downloader",
     "name": "Paroni Downloader",
     "starred": false,

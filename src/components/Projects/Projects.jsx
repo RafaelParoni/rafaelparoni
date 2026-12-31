@@ -116,7 +116,7 @@ export function Projects() {
                             rel="noopener noreferrer"
                             className="project-card__btn project-card__btn--primary"
                           >
-                            <span>Site oficial</span>
+                            <span>{project.liveLabel}</span>
                             <ArrowUpRightIcon size={15} />
                           </a>
                         </div>
@@ -153,7 +153,7 @@ export function Projects() {
                           rel="noopener noreferrer"
                           className="project-card__btn project-card__btn--primary"
                         >
-                          <span>Site oficial</span>
+                          <span>{project.liveLabel}</span>
                           <ArrowUpRightIcon size={15} />
                         </a>
                       )}

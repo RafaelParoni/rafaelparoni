@@ -6,6 +6,7 @@ export const projectCategories = [
   { id: 'todos', label: 'Todos' },
   { id: 'web', label: 'Web' },
   { id: 'desktop', label: 'Desktop & Automação' },
+  { id: 'discord-bot', label: 'Discord Bot' },
 ];
 
 function extractRepoName(url) {
@@ -53,12 +54,43 @@ function normalizeRepoLinks(project) {
   }));
 }
 
+function normalizeLiveLink(project) {
+  const defaultLabel = 'Site oficial';
+
+  if (
+    project.liveUrl &&
+    typeof project.liveUrl === 'object' &&
+    typeof project.liveUrl.url === 'string'
+  ) {
+    const url = project.liveUrl.url.trim();
+    const label =
+      typeof project.liveUrl.label === 'string'
+        ? project.liveUrl.label.trim()
+        : '';
+    return {
+      liveUrl: url || null,
+      liveLabel: label || defaultLabel,
+    };
+  }
+
+  const url =
+    typeof project.liveUrl === 'string' ? project.liveUrl.trim() : '';
+  const label =
+    typeof project.liveLabel === 'string' ? project.liveLabel.trim() : '';
+
+  return {
+    liveUrl: url || null,
+    liveLabel: label || defaultLabel,
+  };
+}
+
 const sortedProjects = [...projectsData].sort(
   (a, b) => Number(Boolean(b.starred)) - Number(Boolean(a.starred))
 );
 
 export const projects = sortedProjects.map((project, index) => ({
   ...project,
+  ...normalizeLiveLink(project),
   starred: Boolean(project.starred),
   number: project.number || String(index + 1).padStart(2, '0'),
   tags: Array.isArray(project.tags) ? project.tags : [],
